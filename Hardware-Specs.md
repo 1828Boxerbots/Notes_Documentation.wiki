@@ -1,9 +1,9 @@
 # Motors
 ## Motor
-[REV NEO](https://github.com/user-attachments/files/18999211/REV-21-1650-DS.pdf)
-[REV NEO 550](https://github.com/user-attachments/files/18999215/REV-21-1651-DS.pdf)
-CIM - TBD
-Mini CIM - TBD
+[REV NEO](https://github.com/user-attachments/files/18999211/REV-21-1650-DS.pdf)   
+[REV NEO 550](https://github.com/user-attachments/files/18999215/REV-21-1651-DS.pdf)   
+CIM - TBD  
+Mini CIM - TBD   
 
 ## Motor Controller
 [REV Spark MAX](https://docs.revrobotics.com/brushless/spark-max/specs)
