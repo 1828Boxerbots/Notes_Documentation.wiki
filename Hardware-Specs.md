@@ -20,6 +20,8 @@ Mini CIM - TBD
 
 ## Photodiode
 [OPT101 Photodiode Threshold ](https://github.com/user-attachments/files/18999153/OPT101_Photodiode_Threshold.pdf)
+[Q20 Series Beam Break](https://github.com/user-attachments/files/18999307/127816.pdf)
+
 
 # Analog
 ## Ultrasonic
