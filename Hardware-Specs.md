@@ -8,6 +8,12 @@ Mini CIM - TBD
 ## Motor Controller
 [REV Spark MAX](https://docs.revrobotics.com/brushless/spark-max/specs)
 
+# Encoder
+## Quadrature
+
+## Absolute
+[REV Through Bore](https://docs.revrobotics.com/rev-crossover-products/sensors/tbe/specs)
+
 # Digital Input Output (DIO)
 ## Hall Effect
 [A3141-A3144 Hall Effect](https://github.com/user-attachments/files/18999155/A3141-2-3-4_HallEffect.pdf)
