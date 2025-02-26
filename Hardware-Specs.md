@@ -1,8 +1,10 @@
 # Digital Input Output (DIO)
 ## Hall Effect
+[A3141-A3144 Hall Effect](https://github.com/user-attachments/files/18999155/A3141-2-3-4_HallEffect.pdf)
 
 ## Photodiode
+[OPT101 Photodiode Threshold ](https://github.com/user-attachments/files/18999153/OPT101_Photodiode_Threshold.pdf)
 
 # Analog
 ## Ultrasonic
-[MAX Botix Ultraonic 1043](Specs/MAXBotics_Ultrasonic_1043.pdf)
+[MAXBotix Ultrasonic 1043](https://github.com/user-attachments/files/18999150/MAXBotics_Ultrasonic_1043.pdf)
