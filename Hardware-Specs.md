@@ -6,7 +6,10 @@ CIM - TBD
 Mini CIM - TBD   
 
 ## Motor Controller
+### CAN
 [REV Spark MAX](https://docs.revrobotics.com/brushless/spark-max/specs)
+
+### PWM
 
 # Encoder
 ## Quadrature
